@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭Currently working on Advanced Jarvis Assistant<br>👯 Looking for collaboration with Python expert<br>🤝 Need help with integration of Algo Trading Bot<br>🌱 Currently learning Python
+🔭Currently working on Advanced Assistant - Zoya <br>👯 Looking for collaboration with Python expert<br>🤝 Need help with integration of Algo Trading Bot<br>🌱 Currently learning Python
 
 
 ## 🌐 Socials:
